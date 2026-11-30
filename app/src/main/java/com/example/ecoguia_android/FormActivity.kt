@@ -21,9 +21,9 @@ class FormActivity : AppCompatActivity() {
         val spinnerContenedor = findViewById<Spinner>(R.id.spinnerContenedor)
         val etInstrucciones = findViewById<EditText>(R.id.etInstrucciones)
         val btnGuardar = findViewById<Button>(R.id.btnGuardar)
-        val btnVolver = findViewById<Button>(R.id.btnVolver) // <-- NUEVO
+        val btnVolver = findViewById<Button>(R.id.btnVolver)
 
-        // 1. Configurar el Spinner con los colores de los contenedores
+
         val coloresContenedores = arrayOf(
             "Contenedor amarillo (Envases)",
             "Contenedor azul (Papel/Cartón)",
@@ -37,7 +37,7 @@ class FormActivity : AppCompatActivity() {
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
         spinnerContenedor.adapter = adapter
 
-        // 2. Recogemos si venimos a editar
+
         val idEditar = intent.getLongExtra("ID_EDITAR", -1L)
 
         if (idEditar != -1L) {
@@ -50,7 +50,7 @@ class FormActivity : AppCompatActivity() {
             }
         }
 
-        // 3. Lógica del botón Guardar
+
         btnGuardar.setOnClickListener {
             val nombre = etNombre.text.toString()
             val contenedor = spinnerContenedor.selectedItem.toString()
@@ -83,9 +83,9 @@ class FormActivity : AppCompatActivity() {
             }
         }
 
-        // 4. Lógica del botón Volver (Cancelar)
+
         btnVolver.setOnClickListener {
-            finish() // Cierra esta pantalla y vuelve a MainActivity
+            finish()
         }
     }
 }
