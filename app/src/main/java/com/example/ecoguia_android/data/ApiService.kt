@@ -20,7 +20,7 @@ interface ApiService {
 }
 
 object RetrofitClient {
-    private const val BASE_URL = "http://192.168.103.131:8080/"
+    private const val BASE_URL = "http://192.168.103.21:8080/"
 
     val apiService: ApiService by lazy {
         Retrofit.Builder()

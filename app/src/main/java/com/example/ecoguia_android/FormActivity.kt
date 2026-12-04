@@ -76,7 +76,7 @@ class FormActivity : AppCompatActivity() {
                         RetrofitClient.apiService.updateResiduo(idEditar, residuo)
                         Toast.makeText(this@FormActivity, "¡Actualizado!", Toast.LENGTH_SHORT).show()
                     }
-                    finish() // Vuelve a la lista
+                    finish()
                 } catch (e: Exception) {
                     Toast.makeText(this@FormActivity, "Error: ${e.message}", Toast.LENGTH_SHORT).show()
                 }
